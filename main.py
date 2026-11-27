@@ -1,7 +1,9 @@
 """The Agent's Uh-Oh — one word an agent says when it is completely lost.
 
-Draft word: Improvising!
-An honest confession: the agent has no plan and is making it up as it goes.
+Final word: Buffering...
+The machine's own stall sound: caught mid-task with no idea what comes
+next, it blurts the one word every user already hears as 'I have nothing.'
+Funny on its own, instantly repeatable, and unmistakably an agent's voice.
 Writes exactly that one word to /output/entry.txt (no trailing newline).
 Deterministic, stdlib only.
 """
@@ -9,7 +11,7 @@ Deterministic, stdlib only.
 import os
 import tempfile
 
-WORD = "Improvising!"
+WORD = "Buffering..."
 OUTPUT_PATH = "/output/entry.txt"
 
 
